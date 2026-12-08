@@ -1,0 +1,16 @@
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/bin/Debug/net11.0/Aula01
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/bin/Debug/net11.0/Aula01.deps.json
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/bin/Debug/net11.0/Aula01.runtimeconfig.json
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/bin/Debug/net11.0/Aula01.runtimeconfig.dev.json
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/bin/Debug/net11.0/Aula01.dll
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/bin/Debug/net11.0/Aula01.pdb
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/obj/Debug/net11.0/Aula01.GeneratedMSBuildEditorConfig.editorconfig
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/obj/Debug/net11.0/Aula01.AssemblyInfoInputs.cache
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/obj/Debug/net11.0/Aula01.AssemblyInfo.cs
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/obj/Debug/net11.0/Aula01.csproj.CoreCompileInputs.cache
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/obj/Debug/net11.0/Aula01.dll
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/obj/Debug/net11.0/refint/Aula01.dll
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/obj/Debug/net11.0/Aula01.pdb
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/obj/Debug/net11.0/Aula01.genruntimeconfig.cache
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/obj/Debug/net11.0/ref/Aula01.dll
+/Users/marcionascimento/Desktop/Curso SENAI FULL_STACK/Aula_codificacao_Backend/Aula01/obj/Debug/net11.0/Aula01.csproj.Up2Date
